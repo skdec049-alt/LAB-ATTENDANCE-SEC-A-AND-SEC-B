@@ -8,7 +8,7 @@ def load_data():
 
 df = load_data()
 
-st.title("🎓 Student Attendance Portal")
+st.title("🎓DEC CSE 1ST SEM ESPP1 LAB ATTENDANCE ")
 st.write("Enter your details below to check your attendance percentage.")
 
 # Sidebar/Input Section
@@ -32,4 +32,5 @@ if st.button("Check Attendance"):
         else:
             st.error("No record found. Please check the spelling or Section.")
     else:
+
         st.warning("Please enter a name.")
